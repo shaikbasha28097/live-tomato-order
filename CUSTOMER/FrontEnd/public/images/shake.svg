@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="72%">
+      <stop offset="0%" stop-color="#f5e3d0"/>
+      <stop offset="100%" stop-color="#c9a581"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5d3822"/>
+      <stop offset="42%" stop-color="#8c5a37"/>
+      <stop offset="100%" stop-color="#3e2213"/>
+    </linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#2c1608" flood-opacity="0.35"/></filter>
+  </defs>
+  <rect width="800" height="540" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <path d="M365 40 L405 160 L422 156 L383 36Z" fill="#271c19"/>
+    <path d="M310 175 L490 175 L466 468 Q400 482 334 468 Z" fill="url(#glass)"/>
+    <path d="M316 250 Q385 280 484 245 L478 300 Q395 340 322 308 Z" fill="#f3dfc9" opacity="0.3"/>
+    <path d="M326 345 Q405 385 474 335 L468 385 Q395 425 330 390 Z" fill="#d9a679" opacity="0.35"/>
+    <path d="M300 176 Q295 110 355 110 Q385 68 430 98 Q495 102 500 176 Z" fill="#fffaf3"/>
+    <path d="M325 142 Q370 120 400 148 Q435 122 475 144" stroke="#4a2613" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <rect x="330" y="195" width="16" height="245" rx="8" fill="#ffffff" opacity="0.18"/>
+    <circle cx="385" cy="118" r="4" fill="#6d432a"/>
+    <circle cx="415" cy="112" r="3" fill="#6d432a"/>
+    <circle cx="445" cy="126" r="4" fill="#6d432a"/>
+  </g>
+</svg>
